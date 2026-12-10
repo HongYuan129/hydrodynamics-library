@@ -14,7 +14,7 @@ First edition: **37 papers**, plus **two linked addenda/errata**. [Download BibT
 
 ## Using the library
 
-Each paper has one entry named by its full title, verified bibliographic details, a short factual summary, and DOI or arXiv links. Related categories cross-link the same entry. Reviews and mixed theory–experiment studies are labelled.
+Click a paper title to open a full-text PDF; **Details** contains its citation. arXiv links open preprints, and some publisher PDFs require access. Short descriptions are AI-written catalogue summaries. References are verified published papers (including scholarly reviews) or arXiv preprints; our notes and AI-assisted research drafts belong under **Our work**.
 
 ## Our work
 

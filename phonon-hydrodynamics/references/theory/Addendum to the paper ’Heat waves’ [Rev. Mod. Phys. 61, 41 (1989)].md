@@ -1,5 +1,7 @@
 # Addendum to the paper "Heat waves" [Rev. Mod. Phys. 61, 41 (1989)]
 
+[**Open paper (PDF)**](https://journals.aps.org/rmp/pdf/10.1103/RevModPhys.62.375) — Publisher PDF. Publisher access may be required.
+
 D. D. Joseph; Luigi Preziosi
 
 Reviews of Modern Physics 62, 375–391 (1990).
@@ -8,7 +10,7 @@ Reviews of Modern Physics 62, 375–391 (1990).
 
 **Addendum.**
 
-Addendum to the 1989 review “Heat waves”.
+**Catalogue summary (AI-written):** Addendum to the 1989 review “Heat waves”.
 
 [Original paper](Heat%20waves.md)
 
