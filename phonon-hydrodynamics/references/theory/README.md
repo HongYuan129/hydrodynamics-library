@@ -28,8 +28,6 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Heat conduction tuning by wave nature of phonons](https://www.science.org/doi/pdf/10.1126/sciadv.1700027) — Maire et al. (2017). [Details](../experiments/Heat%20conduction%20tuning%20by%20wave%20nature%20of%20phonons.md). *Theory and experiment; coherent transport; Publisher access may be required.* Measures heat conduction in phononic nanostructures and combines the data with calculations to investigate coherent phonon interference. *(Cross-listed.)*
 
-- [Ab initio variational approach for evaluating lattice thermal conductivity](https://arxiv.org/pdf/1212.0470) — Fugallo et al. (2013). [Details](../../../relaxon-and-bte/references/theory/Ab%20initio%20variational%20approach%20for%20evaluating%20lattice%20thermal%20conductivity.md). Solves the phonon Boltzmann equation variationally with a conjugate-gradient algorithm, including anharmonic, isotope, and boundary scattering. *(Cross-listed.)*
-
 - [Heat waves](https://journals.aps.org/rmp/pdf/10.1103/RevModPhys.61.41) — Joseph and Preziosi (1989). [Details](Heat%20waves.md). *Published review; Publisher access may be required.* Reviews heat-wave models, thermal relaxation, and the relationship between microscopic descriptions and macroscopic heat equations.
 
 - [Role of Low-Energy Phonons in Thermal Conduction](https://journals.aps.org/pr/pdf/10.1103/PhysRev.95.954) — Herring (1954). [Details](Role%20of%20Low-Energy%20Phonons%20in%20Thermal%20Conduction.md). *Publisher access may be required.* Analyzes how crystal anisotropy changes low-frequency phonon scattering and its contribution to thermal conductivity.

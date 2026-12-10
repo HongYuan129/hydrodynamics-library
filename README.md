@@ -13,10 +13,10 @@ A curated collection on electron, phonon, and coupled electron–phonon hydrodyn
 | --- | --- | --- |
 | Electron hydrodynamics | [Papers](electron-hydrodynamics/references/theory/README.md) | [Papers](electron-hydrodynamics/references/experiments/README.md) |
 | Phonon hydrodynamics | [Papers](phonon-hydrodynamics/references/theory/README.md) | [Papers](phonon-hydrodynamics/references/experiments/README.md) |
-| Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/README.md) | [Papers](coupled-electron-phonon-hydrodynamics/references/experiments/README.md) |
-| Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | [Papers](relaxon-and-bte/references/experiments/README.md) |
+| Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/README.md) | — |
+| Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | — |
 
-**36 papers**, plus **one linked addendum**. [Download BibTeX](bibliography.bib).
+**35 papers**, plus **one linked addendum**. [Download BibTeX](bibliography.bib).
 
 ## Using the library
 
