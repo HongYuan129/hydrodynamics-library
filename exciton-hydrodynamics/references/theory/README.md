@@ -10,4 +10,4 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Thermoelectric response of an interacting two-dimensional electron gas in a quantizing magnetic field](https://arxiv.org/pdf/cond-mat/9607001) — Cooper et al. (1997). [Details](../../../electron-hydrodynamics/references/theory/Thermoelectric%20response%20of%20an%20interacting%20two-dimensional%20electron%20gas%20in%20a%20quantizing%20magnetic%20field.md). Separates transport and magnetization currents in thermoelectric response and derives Onsager relations for interacting electrons in quantizing magnetic fields. *(Cross-listed.)*
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)

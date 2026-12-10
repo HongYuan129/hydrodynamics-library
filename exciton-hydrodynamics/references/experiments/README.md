@@ -22,4 +22,4 @@ Transport, drag, and excitonic-phase measurements; these do not by themselves es
 
 - [Drift mobility of long-living excitons in coupled GaAs quantum wells](https://arxiv.org/pdf/cond-mat/0602586) — Gärtner et al. (2006). [Details](Drift%20mobility%20of%20long-living%20excitons%20in%20coupled%20GaAs%20quantum%20wells.md). Measures indirect-exciton drift in a gate-defined potential gradient and extracts its temperature-dependent mobility in coupled GaAs quantum wells.
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)

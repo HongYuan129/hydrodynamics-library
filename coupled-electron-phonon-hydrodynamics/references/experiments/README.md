@@ -4,4 +4,4 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 No entries in this first selection.
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)

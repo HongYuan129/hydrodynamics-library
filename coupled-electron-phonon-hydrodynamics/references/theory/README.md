@@ -8,4 +8,4 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Transport properties of strongly coupled electron–phonon liquids](https://arxiv.org/pdf/2005.09694) — Levchenko and Schmalian (2020). [Details](Transport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.md). Develops a kinetic theory of a strongly coupled electron–phonon fluid, including common drift, viscosity, and geometry-dependent electrical transport.
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)

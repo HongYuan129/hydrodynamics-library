@@ -32,4 +32,4 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Role of Low-Energy Phonons in Thermal Conduction](https://journals.aps.org/pr/pdf/10.1103/PhysRev.95.954) — Herring (1954). [Details](Role%20of%20Low-Energy%20Phonons%20in%20Thermal%20Conduction.md). *Publisher access may be required.* Analyzes how crystal anisotropy changes low-frequency phonon scattering and its contribution to thermal conductivity.
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)

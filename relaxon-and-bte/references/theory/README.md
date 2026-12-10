@@ -30,4 +30,4 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Model for Lattice Thermal Conductivity at Low Temperatures](https://journals.aps.org/pr/pdf/10.1103/PhysRev.113.1046) — Callaway (1959). [Details](../../../phonon-hydrodynamics/references/theory/Model%20for%20Lattice%20Thermal%20Conductivity%20at%20Low%20Temperatures.md). *Publisher access may be required.* Introduces a relaxation-time model for lattice thermal conductivity that distinguishes normal and resistive phonon scattering. *(Cross-listed.)*
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)

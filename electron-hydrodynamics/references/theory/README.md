@@ -26,4 +26,4 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Hydrodynamic equations and correlation functions](https://courses.physics.ucsd.edu/2020/Fall/physics210b/Kadanoff%20and%20Martin.pdf) — Kadanoff and Martin (1963). [Details](Hydrodynamic%20equations%20and%20correlation%20functions.md). Relates the long-wavelength structure of equilibrium correlation functions to hydrodynamic equations and transport coefficients.
 
-[References](../README.md) · [Category](../../README.md)
+[All categories](../../../README.md)
