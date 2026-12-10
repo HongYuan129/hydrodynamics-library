@@ -32,7 +32,7 @@
 </style>
 <header>
   <h1>Hydrodynamics Reference Library</h1>
-  <p class="muted">Open a title to read the PDF. If it does not load, try Original source.</p>
+  <p class="muted">Read papers here, or use Download PDF to save the attached file. Original source is also available.</p>
 </header>
 <nav aria-label="Categories">
   <a href="#electron-hydrodynamics">Electrons</a>
@@ -61,7 +61,8 @@
     for (const match of markdown.matchAll(/\[([^\n]+?)\]\(([^)\n]+)\)/g)) {
       const target = new URL(match[2], new URL(base, location.href));
       const file = target.pathname.endsWith('/read.html') ? target.searchParams.get('file') : null;
-      const pdf = file ? new URL(file, new URL('./', location.href)) : target;
+      if (!file) continue;
+      const pdf = new URL(file, new URL('./', location.href));
       if (!pdf.pathname.endsWith('.pdf') || !pdf.pathname.includes('/references/')) continue;
       const item = document.createElement('li');
       const link = document.createElement('a');
@@ -73,7 +74,12 @@
       readPDF.textContent = 'Read PDF';
       readPDF.href = link.href;
       readPDF.className = 'read';
-      actions.append(readPDF);
+      const downloadPDF = document.createElement('a');
+      downloadPDF.textContent = 'Download PDF ↓';
+      downloadPDF.href = pdf.href;
+      downloadPDF.download = decodeURIComponent(pdf.pathname.split('/').pop());
+      downloadPDF.className = 'download';
+      actions.append(readPDF, downloadPDF);
       item.append(link, actions);
       const source = sources[decodeURIComponent(pdf.pathname.split('/').pop())];
       if (source) {
