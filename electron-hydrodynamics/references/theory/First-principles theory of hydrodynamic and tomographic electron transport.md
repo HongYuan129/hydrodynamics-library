@@ -1,0 +1,11 @@
+# First-principles theory of hydrodynamic and tomographic electron transport
+
+Changpeng Lin; Nicola Marzari; Andrea Cepellotti; Boris Kozinsky; Jennifer Coulter
+
+arXiv preprint (2026).
+
+[arXiv](https://arxiv.org/abs/2612.00466v1) · [BibTeX](../../../bibliography.bib) (`lin2026FirstPrinciplesTheory`)
+
+Computes screened electron–electron scattering from first principles and uses relaxon spectra to study hydrodynamic and tomographic transport in doped graphene.
+
+[Electron hydrodynamics — theory](README.md)
