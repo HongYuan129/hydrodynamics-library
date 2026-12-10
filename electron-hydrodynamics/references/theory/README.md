@@ -1,5 +1,7 @@
 # Electron hydrodynamics: theory
 
+[Read PDFs in the browser](https://hongyuan129.github.io/hydrodynamics-library/#electron-hydrodynamics)
+
 PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.
 
 - [First-principles theory of hydrodynamic and tomographic electron transport](First-principles%20theory%20of%20hydrodynamic%20and%20tomographic%20electron%20transport.pdf) — Lin et al. (2026). *Preprint.* Computes screened electron–electron scattering from first principles and uses relaxon spectra to study hydrodynamic and tomographic transport in doped graphene.

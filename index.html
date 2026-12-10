@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydrodynamics Reference Library</title>
+<style>
+  :root { color-scheme: light dark; font: 17px/1.6 system-ui, sans-serif; }
+  body { max-width: 980px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.2; margin-bottom: 12px; }
+  h2 { margin-top: 44px; padding-top: 12px; border-top: 1px solid #8995a544; }
+  h3 { font-size: 1.05rem; margin-top: 24px; }
+  a { color: #1264bd; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 24px 0; }
+  li { margin: 12px 0; padding-left: 3px; }
+  ul { padding-left: 22px; }
+  .muted { color: #617080; }
+  .pdf { font-size: .75rem; color: #617080; margin-left: 8px; }
+  #search { width: 100%; box-sizing: border-box; padding: 12px 14px; font: inherit;
+    border: 1px solid #8995a577; border-radius: 6px; background: transparent; color: inherit; }
+  [hidden] { display: none !important; }
+  @media (prefers-color-scheme: dark) {
+    a { color: #8dbfff; } .muted, .pdf { color: #aab8c7; }
+  }
+</style>
+<header>
+  <h1>Hydrodynamics Reference Library</h1>
+  <p class="muted">Open a title to read the PDF.</p>
+  <a href="https://github.com/HongYuan129/hydrodynamics-library">GitHub repository</a>
+</header>
+<nav aria-label="Categories">
+  <a href="#electron-hydrodynamics">Electrons</a>
+  <a href="#phonon-hydrodynamics">Phonons</a>
+  <a href="#coupled-electron-phonon-hydrodynamics">Coupled electrons and phonons</a>
+  <a href="#relaxon-and-bte">Relaxons / BTE</a>
+</nav>
+<label for="search" class="muted">Find a paper</label>
+<input id="search" type="search" placeholder="Search paper titles" autocomplete="off">
+<p id="status" role="status">Loading papers…</p>
+<main id="papers"></main>
+<noscript>Enable JavaScript to load the catalogue, or browse the PDF folders in the GitHub repository.</noscript>
+<script>
+  const categories = [
+    ['electron-hydrodynamics', 'Electron hydrodynamics', ['theory', 'experiments']],
+    ['phonon-hydrodynamics', 'Phonon hydrodynamics', ['theory', 'experiments']],
+    ['coupled-electron-phonon-hydrodynamics', 'Coupled electron–phonon hydrodynamics', ['theory']],
+    ['relaxon-and-bte', 'Relaxon / solving BTE', ['theory']]
+  ];
+  const main = document.querySelector('#papers');
+  const status = document.querySelector('#status');
+  function paperList(markdown, base) {
+    const list = document.createElement('ul');
+    for (const match of markdown.matchAll(/\[([^\n]+?)\]\(([^)\n]+\.pdf)\)/g)) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.textContent = match[1];
+      const pdf = new URL(match[2], new URL(base, location.href));
+      link.href = 'read.html?file=' + encodeURIComponent(pdf.pathname);
+      const badge = document.createElement('span');
+      badge.textContent = 'PDF';
+      badge.className = 'pdf';
+      item.append(link, badge);
+      list.append(item);
+    }
+    return list;
+  }
+  async function read(path) {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error('Cannot load ' + path);
+    return response.text();
+  }
+  function filter() {
+    const query = document.querySelector('#search').value.trim().toLocaleLowerCase();
+    for (const item of main.querySelectorAll('li')) {
+      item.hidden = !item.textContent.toLocaleLowerCase().includes(query);
+    }
+    for (const group of main.querySelectorAll('.group')) {
+      group.hidden = !group.querySelector('li:not([hidden])');
+    }
+    for (const section of main.querySelectorAll('section')) {
+      section.hidden = !section.querySelector('li:not([hidden])');
+    }
+    status.textContent = query && !main.querySelector('li:not([hidden])') ? 'No matching papers.' : '';
+  }
+  async function load() {
+    const quick = document.createElement('section');
+    quick.innerHTML = '<h2>Quick access</h2>';
+    quick.append(paperList(await read('README.md'), './'));
+    main.append(quick);
+    for (const [id, title, folders] of categories) {
+      const section = document.createElement('section');
+      section.id = id;
+      const heading = document.createElement('h2');
+      heading.textContent = title;
+      section.append(heading);
+      for (const folder of folders) {
+        const base = id + '/references/' + folder + '/';
+        const group = document.createElement('div');
+        group.className = 'group';
+        const subheading = document.createElement('h3');
+        subheading.textContent = folder === 'theory' ? 'Theory' : 'Experiments';
+        group.append(subheading, paperList(await read(base + 'README.md'), base));
+        section.append(group);
+      }
+      main.append(section);
+    }
+    document.querySelector('#search').addEventListener('input', filter);
+    filter();
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+  load().catch(() => { status.textContent = 'The catalogue could not load. Please reload the page.'; });
+</script>
+</html>

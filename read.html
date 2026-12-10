@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read paper · Hydrodynamics Reference Library</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px system-ui, sans-serif; background: #e8edf2; }
+  header { height: 48px; display: flex; align-items: center; gap: 20px; padding: 0 18px;
+    background: #14314b; color: white; }
+  header a { color: white; white-space: nowrap; text-underline-offset: 3px; }
+  #title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+  iframe { display: block; width: 100%; height: calc(100dvh - 48px); border: 0; }
+  #error { margin: 30px; }
+  @media (max-width: 600px) { header { gap: 12px; padding: 0 10px; } }
+</style>
+<header>
+  <a href="./">← Library</a>
+  <span id="title">Read paper</span>
+  <a id="download" hidden download>Download PDF</a>
+</header>
+<p id="error" role="status" hidden></p>
+<iframe id="reader" title="Paper PDF viewer" hidden></iframe>
+<script>
+  try {
+    const file = new URLSearchParams(location.search).get('file');
+    if (!file) throw new Error('Choose a paper from the library.');
+    const pdf = new URL(file, location.href);
+    const root = new URL('./', location.href);
+    if (pdf.origin !== root.origin || !pdf.pathname.startsWith(root.pathname) ||
+        !pdf.pathname.endsWith('.pdf') || !pdf.pathname.includes('/references/')) {
+      throw new Error('This paper is not in the reference library.');
+    }
+    const title = decodeURIComponent(pdf.pathname.split('/').pop()).replace(/\.pdf$/, '');
+    document.title = title + ' · Hydrodynamics Reference Library';
+    document.querySelector('#title').textContent = title;
+    const download = document.querySelector('#download');
+    download.href = pdf.href;
+    download.hidden = false;
+    const reader = document.querySelector('#reader');
+    reader.src = 'assets/pdfjs/web/viewer.html?file=' + encodeURIComponent(pdf.href);
+    reader.hidden = false;
+  } catch (error) {
+    document.querySelector('#error').hidden = false;
+    document.querySelector('#error').textContent = error.message;
+  }
+</script>
+</html>
