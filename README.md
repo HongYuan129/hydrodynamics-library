@@ -2,23 +2,21 @@
 
 A curated collection on electron, phonon, coupled electron–phonon, and exciton hydrodynamics, with relaxon and Boltzmann-equation methods.
 
-| Category | Theory | Experiments | Our work |
-| --- | --- | --- | --- |
-| Electron hydrodynamics | [Papers](electron-hydrodynamics/references/theory/README.md) | [Papers](electron-hydrodynamics/references/experiments/README.md) | [Notes & code](electron-hydrodynamics/our-work/README.md) |
-| Phonon hydrodynamics | [Papers](phonon-hydrodynamics/references/theory/README.md) | [Papers](phonon-hydrodynamics/references/experiments/README.md) | [Notes & code](phonon-hydrodynamics/our-work/README.md) |
-| Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/README.md) | [Papers](coupled-electron-phonon-hydrodynamics/references/experiments/README.md) | [Notes & code](coupled-electron-phonon-hydrodynamics/our-work/README.md) |
-| Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | [Papers](relaxon-and-bte/references/experiments/README.md) | [Notes & code](relaxon-and-bte/our-work/README.md) |
-| Exciton hydrodynamics | [Papers](exciton-hydrodynamics/references/theory/README.md) | [Papers](exciton-hydrodynamics/references/experiments/README.md) | [Notes & code](exciton-hydrodynamics/our-work/README.md) |
+| Category | Theory | Experiments |
+| --- | --- | --- |
+| Electron hydrodynamics | [Papers](electron-hydrodynamics/references/theory/README.md) | [Papers](electron-hydrodynamics/references/experiments/README.md) |
+| Phonon hydrodynamics | [Papers](phonon-hydrodynamics/references/theory/README.md) | [Papers](phonon-hydrodynamics/references/experiments/README.md) |
+| Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/README.md) | [Papers](coupled-electron-phonon-hydrodynamics/references/experiments/README.md) |
+| Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | [Papers](relaxon-and-bte/references/experiments/README.md) |
+| Exciton hydrodynamics | [Papers](exciton-hydrodynamics/references/theory/README.md) | [Papers](exciton-hydrodynamics/references/experiments/README.md) |
 
 First edition: **37 papers**, plus **two linked addenda/errata**. [Download BibTeX](bibliography.bib).
 
 ## Using the library
 
-Click a paper title to open a full-text PDF; **Details** contains its citation. arXiv links open preprints, and some publisher PDFs require access. Short descriptions are AI-written catalogue summaries. References are verified published papers (including scholarly reviews) or arXiv preprints; our notes and AI-assisted research drafts belong under **Our work**.
+Click a paper title to open a full-text PDF; **Details** contains its citation. arXiv links open preprints, and some publisher PDFs require access. Short descriptions are AI-written catalogue summaries. References are verified published papers (including scholarly reviews) or arXiv preprints; our notes and AI-assisted research drafts are kept separately.
 
-## Our work
-
-Notes and code appear together under **Our work**. No research notes or code have been released in this edition. Local paper copies and unpublished work are maintained separately in a private repository.
+Local paper copies and unpublished notes and code are maintained separately in a private repository.
 
 ## Adding references
 
