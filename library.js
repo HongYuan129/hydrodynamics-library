@@ -22,12 +22,11 @@ function paperURL(path) {
   url.searchParams.set('file', path);
   return url.href;
 }
-function parsePapers(markdown) {
+function parsePapers(markdown, base = root) {
   const found = [];
   for (const match of markdown.matchAll(/\[([^\n]+?)\]\(([^)\n]+)\)/g)) {
-    const url = new URL(match[2], root);
-    if (!url.pathname.endsWith('/read.html')) continue;
-    const path = pdfPath(url.searchParams.get('file') || '');
+    const url = new URL(match[2], new URL(base, root));
+    const path = pdfPath(url.pathname.endsWith('/read.html') ? url.searchParams.get('file') || '' : url.href);
     if (path) found.push({ path, title: match[1] });
   }
   return found;
@@ -194,7 +193,7 @@ async function load() {
       const path = id + '/references/' + folder + '/zz-README.md';
       const group = document.createElement('section'); group.className = 'group'; group.id = id + '-' + folder;
       const heading = document.createElement('h3'); heading.textContent = folder === 'theory' ? 'Theory' : 'Experiments'; group.append(heading);
-      addList(group, parsePapers(readmes.get(path)));
+      addList(group, parsePapers(readmes.get(path), id + '/references/' + folder + '/'));
       addReadme(group, path, 'README');
       category.append(group);
     }
