@@ -1,6 +1,6 @@
 # Hydrodynamics Reference Library
 
-A curated collection on electron, phonon, coupled electron–phonon, and exciton hydrodynamics, with relaxon and Boltzmann-equation methods.
+A curated collection on electron, phonon, and coupled electron–phonon hydrodynamics, with relaxon and Boltzmann-equation methods.
 
 | Category | Theory | Experiments |
 | --- | --- | --- |
@@ -8,9 +8,8 @@ A curated collection on electron, phonon, coupled electron–phonon, and exciton
 | Phonon hydrodynamics | [Papers](phonon-hydrodynamics/references/theory/README.md) | [Papers](phonon-hydrodynamics/references/experiments/README.md) |
 | Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/README.md) | [Papers](coupled-electron-phonon-hydrodynamics/references/experiments/README.md) |
 | Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | [Papers](relaxon-and-bte/references/experiments/README.md) |
-| Exciton hydrodynamics | [Papers](exciton-hydrodynamics/references/theory/README.md) | [Papers](exciton-hydrodynamics/references/experiments/README.md) |
 
-**55 papers**, plus **two linked addenda/errata**. [Download BibTeX](bibliography.bib).
+**37 papers**, plus **one linked addendum**. [Download BibTeX](bibliography.bib).
 
 ## Using the library
 

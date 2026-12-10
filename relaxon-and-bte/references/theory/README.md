@@ -18,13 +18,9 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Wigner Formulation of Thermal Transport in Solids](https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevX.12.041011/fulltext) — Simoncelli et al. (2022). [Details](Wigner%20Formulation%20of%20Thermal%20Transport%20in%20Solids.md). Formulates thermal transport using a Wigner equation that includes both propagating phonons and coherence between vibrational modes.
 
-- [Thermoelectric transport in coupled double layers with interlayer excitons and exciton condensation](https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevB.102.235304/fulltext) — Hu et al. (2020). [Details](../../../exciton-hydrodynamics/references/theory/Thermoelectric%20transport%20in%20coupled%20double%20layers%20with%20interlayer%20excitons%20and%20exciton%20condensation.md). Uses quantum Boltzmann theory to study bilayer thermoelectric transport with exciton formation, dissociation, and condensation. *(Cross-listed.)*
-
 - [Thermal Transport in Crystals as a Kinetic Theory of Relaxons](https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevX.6.041013/fulltext) — Cepellotti and Marzari (2016). [Details](Thermal%20Transport%20in%20Crystals%20as%20a%20Kinetic%20Theory%20of%20Relaxons.md). Defines relaxons as collective eigenmodes of the phonon scattering matrix and expresses thermal conductivity through their relaxation properties.
 
 - [Quantum critical transport in clean graphene](https://arxiv.org/pdf/0802.4289) — Fritz et al. (2008). [Details](../../../electron-hydrodynamics/references/theory/Quantum%20critical%20transport%20in%20clean%20graphene.md). Solves the quantum Boltzmann equation for clean charge-neutral graphene and obtains its collision-dominated conductivity. *(Cross-listed.)*
-
-- [Coordinate shift in the semiclassical Boltzmann equation and the anomalous Hall effect](https://arxiv.org/pdf/cond-mat/0511310) — Sinitsyn et al. (2006). [Details](Coordinate%20shift%20in%20the%20semiclassical%20Boltzmann%20equation%20and%20the%20anomalous%20Hall%20effect.md). Derives a gauge-invariant scattering-induced coordinate shift and incorporates side-jump contributions into semiclassical Boltzmann transport.
 
 - [Hydrodynamic equations and correlation functions](https://courses.physics.ucsd.edu/2020/Fall/physics210b/Kadanoff%20and%20Martin.pdf) — Kadanoff and Martin (1963). [Details](../../../electron-hydrodynamics/references/theory/Hydrodynamic%20equations%20and%20correlation%20functions.md). Relates the long-wavelength structure of equilibrium correlation functions to hydrodynamic equations and transport coefficients. *(Cross-listed.)*
 

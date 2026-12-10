@@ -20,8 +20,6 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Berry-Phase Effect in Anomalous Thermoelectric Transport](https://arxiv.org/pdf/cond-mat/0604561) — Xiao et al. (2006). [Details](Berry-Phase%20Effect%20in%20Anomalous%20Thermoelectric%20Transport.md). Derives Berry-phase and orbital-magnetization contributions to anomalous thermoelectric transport and their Mott and Onsager relations.
 
-- [Coordinate shift in the semiclassical Boltzmann equation and the anomalous Hall effect](https://arxiv.org/pdf/cond-mat/0511310) — Sinitsyn et al. (2006). [Details](../../../relaxon-and-bte/references/theory/Coordinate%20shift%20in%20the%20semiclassical%20Boltzmann%20equation%20and%20the%20anomalous%20Hall%20effect.md). Derives a gauge-invariant scattering-induced coordinate shift and incorporates side-jump contributions into semiclassical Boltzmann transport. *(Cross-listed.)*
-
 - [Hydrodynamic effects in solids at low temperature](https://ufn.ru/ufn68/ufn68_2/ufn682g.pdf) — Gurzhi (1968). [Details](Hydrodynamic%20effects%20in%20solids%20at%20low%20temperature.md). *Published review.* Reviews hydrodynamic transport in solids, including phonon heat flow, second sound, and electron transport in confined samples.
 
 - [Hydrodynamic equations and correlation functions](https://courses.physics.ucsd.edu/2020/Fall/physics210b/Kadanoff%20and%20Martin.pdf) — Kadanoff and Martin (1963). [Details](Hydrodynamic%20equations%20and%20correlation%20functions.md). Relates the long-wavelength structure of equilibrium correlation functions to hydrodynamic equations and transport coefficients.
@@ -33,5 +31,9 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 - [Thermoelectric response of an interacting two-dimensional electron gas in a quantizing magnetic field](https://arxiv.org/pdf/cond-mat/9607001) — Cooper et al. (1997). [Details](Thermoelectric%20response%20of%20an%20interacting%20two-dimensional%20electron%20gas%20in%20a%20quantizing%20magnetic%20field.md). Separates transport and magnetization currents in thermoelectric response and derives Onsager relations for interacting electrons in quantizing magnetic fields.
 
 - [Electron-electron scattering in linear transport in two-dimensional systems](https://arxiv.org/pdf/cond-mat/9510044) — Hu and Flensberg (1996). [Details](../../../relaxon-and-bte/references/theory/Electron-electron%20scattering%20in%20linear%20transport%20in%20two-dimensional%20systems.md). Constructs a symmetric electron–electron collision matrix for linear-response Boltzmann calculations with finite-temperature dynamic screening. *(Cross-listed.)*
+
+## Related background
+
+- [Coordinate shift in the semiclassical Boltzmann equation and the anomalous Hall effect](https://arxiv.org/pdf/cond-mat/0511310) — Sinitsyn et al. (2006). [Details](Coordinate%20shift%20in%20the%20semiclassical%20Boltzmann%20equation%20and%20the%20anomalous%20Hall%20effect.md). Derives a gauge-invariant scattering-induced coordinate shift and incorporates side-jump contributions into semiclassical Boltzmann transport.
 
 [All categories](../../../README.md)

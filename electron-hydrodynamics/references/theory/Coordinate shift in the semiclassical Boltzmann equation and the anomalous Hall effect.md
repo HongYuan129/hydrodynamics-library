@@ -10,4 +10,4 @@ Physical Review B 73, 075318 (2006).
 
 **Catalogue summary (AI-written):** Derives a gauge-invariant scattering-induced coordinate shift and incorporates side-jump contributions into semiclassical Boltzmann transport.
 
-[Relaxon / solving BTE — theory](README.md)
+[Electron hydrodynamics — theory](README.md)
