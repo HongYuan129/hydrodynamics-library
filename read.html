@@ -13,9 +13,17 @@
   header a { color: white; white-space: nowrap; text-underline-offset: 3px; }
   #title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
   header { flex-shrink: 0; }
-  #alternatives { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px;
-    padding: 9px 18px; background: white; color: #35485a; }
-  #alternatives a { color: #1264bd; text-underline-offset: 3px; }
+  #alternatives { display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    flex-shrink: 0; padding: 12px 18px; background: #fff4ce; color: #283b4c;
+    border-bottom: 2px solid #d6ad42; }
+  #alternatives strong { width: 100%; font-size: 15px; }
+  #alternatives a { display: inline-flex; align-items: center; justify-content: center;
+    min-height: 46px; padding: 10px 18px; border: 2px solid #1264bd; border-radius: 6px;
+    font-size: 16px; font-weight: 700; text-decoration: none; }
+  #source { background: #1264bd; color: white; }
+  #download { background: white; color: #124f91; }
+  #alternatives a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 3px solid #e58200; outline-offset: 3px; }
   iframe { display: block; width: 100%; flex: 1; min-height: 0; border: 0; }
   #error { margin: 30px; }
   @media (max-width: 600px) { header { gap: 12px; padding: 0 10px; } }
@@ -25,9 +33,9 @@
   <span id="title">Read paper</span>
 </header>
 <nav id="alternatives" aria-label="Alternative ways to open this paper" hidden>
-  <span>Not loading?</span>
-  <a id="source" target="_blank" rel="noopener noreferrer" hidden>Original source ↗</a>
-  <a id="download" download>Download PDF</a>
+  <strong>Paper not opening? Use one of these buttons:</strong>
+  <a id="source" target="_blank" rel="noopener noreferrer" hidden>Open original source ↗</a>
+  <a id="download" download>Download PDF ↓</a>
 </nav>
 <p id="error" role="status" hidden></p>
 <iframe id="reader" title="Paper PDF viewer" hidden></iframe>

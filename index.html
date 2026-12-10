@@ -15,13 +15,19 @@
   li { margin: 12px 0; padding-left: 3px; }
   ul { padding-left: 22px; }
   .muted { color: #617080; }
-  .pdf { font-size: .75rem; color: #617080; margin-left: 8px; }
-  .source { font-size: .8rem; margin-left: 12px; white-space: nowrap; }
+  .paper-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .paper-actions a { display: inline-flex; align-items: center; min-height: 42px;
+    box-sizing: border-box; padding: 7px 14px; border: 1px solid #1264bd;
+    border-radius: 5px; font-size: .85rem; font-weight: 650; text-decoration: none; }
+  .paper-actions a:hover { text-decoration: underline; }
+  .paper-actions .read { background: #1264bd; color: white; }
+  a:focus-visible { outline: 3px solid #e58200; outline-offset: 3px; }
   #search { width: 100%; box-sizing: border-box; padding: 12px 14px; font: inherit;
     border: 1px solid #8995a577; border-radius: 6px; background: transparent; color: inherit; }
   [hidden] { display: none !important; }
   @media (prefers-color-scheme: dark) {
-    a { color: #8dbfff; } .muted, .pdf { color: #aab8c7; }
+    a { color: #8dbfff; } .muted { color: #aab8c7; }
+    .paper-actions a { border-color: #8dbfff; }
   }
 </style>
 <header>
@@ -61,10 +67,14 @@
       const link = document.createElement('a');
       link.textContent = match[1];
       link.href = 'read.html?file=' + encodeURIComponent(pdf.pathname);
-      const badge = document.createElement('span');
-      badge.textContent = 'PDF';
-      badge.className = 'pdf';
-      item.append(link, badge);
+      const actions = document.createElement('div');
+      actions.className = 'paper-actions';
+      const readPDF = document.createElement('a');
+      readPDF.textContent = 'Read PDF';
+      readPDF.href = link.href;
+      readPDF.className = 'read';
+      actions.append(readPDF);
+      item.append(link, actions);
       const source = sources[decodeURIComponent(pdf.pathname.split('/').pop())];
       if (source) {
         const alternate = document.createElement('a');
@@ -73,7 +83,7 @@
         alternate.href = source;
         alternate.target = '_blank';
         alternate.rel = 'noopener noreferrer';
-        item.append(alternate);
+        actions.append(alternate);
       }
       list.append(item);
     }
