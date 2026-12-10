@@ -10,4 +10,4 @@ Proceedings of the Physical Society 85, 921–930 (1965).
 
 **Catalogue summary (AI-written):** Separates drift and diffusive contributions to the phonon distribution when normal collisions conserve crystal momentum.
 
-[Relaxon / solving BTE — theory](README.md)
+[Relaxon / solving BTE — theory](../../../relaxon-and-bte/references/theory/README.md)

@@ -10,4 +10,4 @@ Physical Review 148, 766–778 (1966).
 
 **Catalogue summary (AI-written):** Expands the linearized phonon Boltzmann equation in collision-operator eigenmodes and derives macroscopic equations for heat transport and second sound.
 
-[Relaxon / solving BTE — theory](README.md)
+[Relaxon / solving BTE — theory](../../../relaxon-and-bte/references/theory/README.md)

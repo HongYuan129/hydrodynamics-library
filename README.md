@@ -10,7 +10,7 @@ A curated collection on electron, phonon, coupled electron–phonon, and exciton
 | Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | [Papers](relaxon-and-bte/references/experiments/README.md) |
 | Exciton hydrodynamics | [Papers](exciton-hydrodynamics/references/theory/README.md) | [Papers](exciton-hydrodynamics/references/experiments/README.md) |
 
-First edition: **37 papers**, plus **two linked addenda/errata**. [Download BibTeX](bibliography.bib).
+**55 papers**, plus **two linked addenda/errata**. [Download BibTeX](bibliography.bib).
 
 ## Using the library
 
@@ -20,4 +20,4 @@ Local paper copies and unpublished notes and code are maintained separately in a
 
 ## Adding references
 
-Add a full-title entry under the primary category’s theory or experiments folder, update its index and the bibliography, and cross-link related categories. Attach corrections and supplements to the original paper’s entry.
+Include marked papers and papers found in multiple source folders. Add a full-title entry under the primary category’s theory or experiments folder, update its index and the bibliography, and cross-link related categories. Attach corrections and supplements to the original paper’s entry.

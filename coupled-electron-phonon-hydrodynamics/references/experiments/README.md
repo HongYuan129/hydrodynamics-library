@@ -2,6 +2,6 @@
 
 Click a title to open its PDF; **Details** contains the citation. Short descriptions are AI-written catalogue summaries.
 
-No entries in this first selection.
+No entries yet.
 
 [All categories](../../../README.md)
