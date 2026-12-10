@@ -16,6 +16,7 @@
   ul { padding-left: 22px; }
   .muted { color: #617080; }
   .pdf { font-size: .75rem; color: #617080; margin-left: 8px; }
+  .source { font-size: .8rem; margin-left: 12px; white-space: nowrap; }
   #search { width: 100%; box-sizing: border-box; padding: 12px 14px; font: inherit;
     border: 1px solid #8995a577; border-radius: 6px; background: transparent; color: inherit; }
   [hidden] { display: none !important; }
@@ -25,7 +26,7 @@
 </style>
 <header>
   <h1>Hydrodynamics Reference Library</h1>
-  <p class="muted">Open a title to read the PDF.</p>
+  <p class="muted">Open a title to read the PDF. If it does not load, try Original source.</p>
 </header>
 <nav aria-label="Categories">
   <a href="#electron-hydrodynamics">Electrons</a>
@@ -48,6 +49,7 @@
   ];
   const main = document.querySelector('#papers');
   const status = document.querySelector('#status');
+  let sources = {};
   function paperList(markdown, base) {
     const list = document.createElement('ul');
     for (const match of markdown.matchAll(/\[([^\n]+?)\]\(([^)\n]+)\)/g)) {
@@ -63,6 +65,16 @@
       badge.textContent = 'PDF';
       badge.className = 'pdf';
       item.append(link, badge);
+      const source = sources[decodeURIComponent(pdf.pathname.split('/').pop())];
+      if (source) {
+        const alternate = document.createElement('a');
+        alternate.textContent = 'Original source ↗';
+        alternate.className = 'source';
+        alternate.href = source;
+        alternate.target = '_blank';
+        alternate.rel = 'noopener noreferrer';
+        item.append(alternate);
+      }
       list.append(item);
     }
     return list;
@@ -86,6 +98,7 @@
     status.textContent = query && !main.querySelector('li:not([hidden])') ? 'No matching papers.' : '';
   }
   async function load() {
+    sources = await read('paper-sources.json').then(JSON.parse).catch(() => ({}));
     const quick = document.createElement('section');
     quick.innerHTML = '<h2>Quick access</h2>';
     quick.append(paperList(await read('README.md'), './'));

@@ -5,20 +5,30 @@
 <title>Read paper · Hydrodynamics Reference Library</title>
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; font: 14px system-ui, sans-serif; background: #e8edf2; }
+  body { margin: 0; height: 100dvh; display: flex; flex-direction: column;
+    font: 14px system-ui, sans-serif; background: #e8edf2; }
+  [hidden] { display: none !important; }
   header { height: 48px; display: flex; align-items: center; gap: 20px; padding: 0 18px;
     background: #14314b; color: white; }
   header a { color: white; white-space: nowrap; text-underline-offset: 3px; }
   #title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
-  iframe { display: block; width: 100%; height: calc(100dvh - 48px); border: 0; }
+  header { flex-shrink: 0; }
+  #alternatives { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px;
+    padding: 9px 18px; background: white; color: #35485a; }
+  #alternatives a { color: #1264bd; text-underline-offset: 3px; }
+  iframe { display: block; width: 100%; flex: 1; min-height: 0; border: 0; }
   #error { margin: 30px; }
   @media (max-width: 600px) { header { gap: 12px; padding: 0 10px; } }
 </style>
 <header>
   <a href="./">← Library</a>
   <span id="title">Read paper</span>
-  <a id="download" hidden download>Download PDF</a>
 </header>
+<nav id="alternatives" aria-label="Alternative ways to open this paper" hidden>
+  <span>Not loading?</span>
+  <a id="source" target="_blank" rel="noopener noreferrer" hidden>Original source ↗</a>
+  <a id="download" download>Download PDF</a>
+</nav>
 <p id="error" role="status" hidden></p>
 <iframe id="reader" title="Paper PDF viewer" hidden></iframe>
 <script>
@@ -36,7 +46,17 @@
     document.querySelector('#title').textContent = title;
     const download = document.querySelector('#download');
     download.href = pdf.href;
-    download.hidden = false;
+    document.querySelector('#alternatives').hidden = false;
+    fetch('paper-sources.json').then(response => {
+      if (!response.ok) throw new Error('Source list unavailable');
+      return response.json();
+    }).then(sources => {
+      const source = sources[decodeURIComponent(pdf.pathname.split('/').pop())];
+      if (!source) return;
+      const link = document.querySelector('#source');
+      link.href = source;
+      link.hidden = false;
+    }).catch(() => {});
     const reader = document.querySelector('#reader');
     reader.src = 'assets/pdfjs/web/viewer.html?file=' + encodeURIComponent(pdf.href);
     reader.hidden = false;

@@ -6,10 +6,10 @@ A curated collection on electron, phonon, and coupled electron–phonon hydrodyn
 
 ## Quick access
 
-- [First-principles theory of hydrodynamic and tomographic electron transport](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FFirst-principles%20theory%20of%20hydrodynamic%20and%20tomographic%20electron%20transport.pdf)
-- [Coupled electron-phonon hydrodynamics and viscous thermoelectric equations](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FCoupled%20electron-phonon%20hydrodynamics%20and%20viscous%20thermoelectric%20equations.pdf)
-- [Transport properties of strongly coupled electron–phonon liquids](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FTransport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.pdf)
-- [Quantitative measurement of viscosity in two-dimensional electron fluids](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=electron-hydrodynamics%2Freferences%2Fexperiments%2FQuantitative%20measurement%20of%20viscosity%20in%20two-dimensional%20electron%20fluids.pdf)
+- [First-principles theory of hydrodynamic and tomographic electron transport](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FFirst-principles%20theory%20of%20hydrodynamic%20and%20tomographic%20electron%20transport.pdf) · [Original source](https://arxiv.org/pdf/2612.00466v1)
+- [Coupled electron-phonon hydrodynamics and viscous thermoelectric equations](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FCoupled%20electron-phonon%20hydrodynamics%20and%20viscous%20thermoelectric%20equations.pdf) · [Original source](https://arxiv.org/pdf/2503.07560v4)
+- [Transport properties of strongly coupled electron–phonon liquids](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FTransport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.pdf) · [Original source](https://arxiv.org/pdf/2005.09694)
+- [Quantitative measurement of viscosity in two-dimensional electron fluids](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=electron-hydrodynamics%2Freferences%2Fexperiments%2FQuantitative%20measurement%20of%20viscosity%20in%20two-dimensional%20electron%20fluids.pdf) · [Original source](https://arxiv.org/pdf/2407.05026)
 
 | Category | Theory | Experiments |
 | --- | --- | --- |
