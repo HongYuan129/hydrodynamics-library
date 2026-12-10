@@ -1,5 +1,7 @@
 # Relaxon / solving BTE: theory
 
+[Read these papers](https://hongyuan129.github.io/hydrodynamics-library/#relaxon-and-bte)
+
 Collision-operator eigenmodes and methods for solving electron, phonon, and coupled electron–phonon Boltzmann equations. PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.
 
 ## Relaxons and collision eigenmodes

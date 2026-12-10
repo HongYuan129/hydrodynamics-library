@@ -1,5 +1,7 @@
 # Coupled electron–phonon hydrodynamics: theory
 
+[Read these papers](https://hongyuan129.github.io/hydrodynamics-library/#coupled-electron-phonon-hydrodynamics)
+
 PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.
 
 - [Coupled electron-phonon hydrodynamics and viscous thermoelectric equations](Coupled%20electron-phonon%20hydrodynamics%20and%20viscous%20thermoelectric%20equations.pdf) — Coulter et al. (2025). *Preprint.* Derives viscous thermoelectric equations from coupled electron–phonon kinetics and relates composite relaxon modes to viscosity and drag.

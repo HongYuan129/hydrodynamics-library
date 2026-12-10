@@ -1,5 +1,7 @@
 # Electron hydrodynamics: experiments
 
+[Read these papers](https://hongyuan129.github.io/hydrodynamics-library/#electron-hydrodynamics)
+
 PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.
 
 - [Quantitative measurement of viscosity in two-dimensional electron fluids](Quantitative%20measurement%20of%20viscosity%20in%20two-dimensional%20electron%20fluids.pdf) — Zeng et al. (2026). Uses magnetoresistance in graphene Corbino devices to separate ohmic and viscous contributions and extract electron viscosity.
