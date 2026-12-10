@@ -6,11 +6,11 @@ Click a title to open its PDF; **Details** contains the citation. Short descript
 
 - [Coupled electron-phonon hydrodynamics and viscous thermoelectric equations](https://arxiv.org/pdf/2503.07560v4) — Coulter et al. (2025). [Details](../../../coupled-electron-phonon-hydrodynamics/references/theory/Coupled%20electron-phonon%20hydrodynamics%20and%20viscous%20thermoelectric%20equations.md). *Preprint.* Derives viscous thermoelectric equations from coupled electron–phonon kinetics and relates composite relaxon modes to viscosity and drag. *(Cross-listed.)*
 
+- [Transport properties of strongly coupled electron–phonon liquids](https://arxiv.org/pdf/2005.09694) — Levchenko and Schmalian (2020). [Details](../../../coupled-electron-phonon-hydrodynamics/references/theory/Transport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.md). Develops a kinetic theory of a strongly coupled electron–phonon fluid, including common drift, viscosity, and geometry-dependent electrical transport. *(Cross-listed.)*
+
 - [Heat-bath approach to anomalous thermal transport: Effects of inelastic scattering](https://arxiv.org/pdf/2112.13148) — Wang et al. (2022). [Details](Heat-bath%20approach%20to%20anomalous%20thermal%20transport%20%E2%80%93%20Effects%20of%20inelastic%20scattering.md). Uses a heat-bath formulation to calculate anomalous charge and heat transport with inelastic scattering and Berry curvature.
 
 - [Hydrodynamic approach to two-dimensional electron systems](https://arxiv.org/pdf/2207.10004) — Narozhny (2022). [Details](Hydrodynamic%20approach%20to%20two-dimensional%20electron%20systems.md). *Published review.* Reviews kinetic derivations of electronic hydrodynamics, transport coefficients, and comparisons with graphene experiments.
-
-- [Transport properties of strongly coupled electron–phonon liquids](https://arxiv.org/pdf/2005.09694) — Levchenko and Schmalian (2020). [Details](../../../coupled-electron-phonon-hydrodynamics/references/theory/Transport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.md). Develops a kinetic theory of a strongly coupled electron–phonon fluid, including common drift, viscosity, and geometry-dependent electrical transport. *(Cross-listed.)*
 
 - [Boundary conditions of viscous electron flow](https://arxiv.org/pdf/1806.03933) — Kiselev and Schmalian (2019). [Details](Boundary%20conditions%20of%20viscous%20electron%20flow.md). Derives slip lengths from boundary scattering in Dirac and Fermi liquids and relates microscopic wall scattering to hydrodynamic boundary conditions.
 
