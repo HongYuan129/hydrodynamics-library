@@ -2,75 +2,34 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Read paper · Hydrodynamics Reference Library</title>
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; height: 100dvh; display: flex; flex-direction: column;
-    font: 14px system-ui, sans-serif; background: #e8edf2; }
-  [hidden] { display: none !important; }
-  header { height: 48px; display: flex; align-items: center; gap: 20px; padding: 0 18px;
-    background: #14314b; color: white; }
-  header a { color: white; white-space: nowrap; text-underline-offset: 3px; }
-  #title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
-  header { flex-shrink: 0; }
-  #alternatives { display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
-    flex-shrink: 0; padding: 12px 18px; background: #fff4ce; color: #283b4c;
-    border-bottom: 2px solid #d6ad42; }
-  #alternatives strong { width: 100%; font-size: 15px; }
-  #alternatives a { display: inline-flex; align-items: center; justify-content: center;
-    min-height: 46px; padding: 10px 18px; border: 2px solid #1264bd; border-radius: 6px;
-    font-size: 16px; font-weight: 700; text-decoration: none; }
-  #source { background: #1264bd; color: white; }
-  #download { background: white; color: #124f91; }
-  #alternatives a:hover { text-decoration: underline; }
-  a:focus-visible { outline: 3px solid #e58200; outline-offset: 3px; }
-  iframe { display: block; width: 100%; flex: 1; min-height: 0; border: 0; }
-  #error { margin: 30px; }
-  @media (max-width: 600px) { header { gap: 12px; padding: 0 10px; } }
-</style>
-<header>
-  <a href="./">← Library</a>
-  <span id="title">Read paper</span>
+<title>Hydrodynamics Reference Library</title>
+<link rel="stylesheet" href="library.css">
+<body>
+<header class="topbar">
+  <button id="toggle" aria-controls="sidebar" aria-expanded="false">Papers ☰</button>
+  <a href="./">Hydrodynamics Library</a>
 </header>
-<nav id="alternatives" aria-label="Alternative ways to open this paper" hidden>
-  <strong>Paper not opening? Use one of these buttons:</strong>
-  <a id="source" target="_blank" rel="noopener noreferrer" hidden>Open original source ↗</a>
-  <a id="download" download>Download PDF ↓</a>
-</nav>
-<p id="error" role="status" hidden></p>
-<iframe id="reader" title="Paper PDF viewer" hidden></iframe>
-<script>
-  try {
-    const file = new URLSearchParams(location.search).get('file');
-    if (!file) throw new Error('Choose a paper from the library.');
-    const pdf = new URL(file, location.href);
-    const root = new URL('./', location.href);
-    if (pdf.origin !== root.origin || !pdf.pathname.startsWith(root.pathname) ||
-        !pdf.pathname.endsWith('.pdf') || !pdf.pathname.includes('/references/')) {
-      throw new Error('This paper is not in the reference library.');
-    }
-    const title = decodeURIComponent(pdf.pathname.split('/').pop()).replace(/\.pdf$/, '');
-    document.title = title + ' · Hydrodynamics Reference Library';
-    document.querySelector('#title').textContent = title;
-    const download = document.querySelector('#download');
-    download.href = pdf.href;
-    document.querySelector('#alternatives').hidden = false;
-    fetch('paper-sources.json').then(response => {
-      if (!response.ok) throw new Error('Source list unavailable');
-      return response.json();
-    }).then(sources => {
-      const source = sources[decodeURIComponent(pdf.pathname.split('/').pop())];
-      if (!source) return;
-      const link = document.querySelector('#source');
-      link.href = source;
-      link.hidden = false;
-    }).catch(() => {});
-    const reader = document.querySelector('#reader');
-    reader.src = 'assets/pdfjs/web/viewer.html?file=' + encodeURIComponent(pdf.href);
-    reader.hidden = false;
-  } catch (error) {
-    document.querySelector('#error').hidden = false;
-    document.querySelector('#error').textContent = error.message;
-  }
-</script>
+<div class="layout">
+  <aside id="sidebar" aria-label="Reference list">
+    <label for="search">Find a paper</label>
+    <input id="search" type="search" placeholder="Search titles" autocomplete="off">
+    <p id="status" role="status">Loading papers…</p>
+    <nav id="papers" aria-label="Papers"></nav>
+  </aside>
+  <main id="content">
+    <header id="paper-header" hidden>
+      <h1 id="title"></h1>
+      <nav id="actions" aria-label="Paper controls" hidden>
+        <a id="source" target="_blank" rel="noopener noreferrer">Original source ↗</a>
+        <a id="download" download>Save PDF ↓</a>
+      </nav>
+    </header>
+    <p id="welcome">Select a paper from the list.</p>
+    <iframe id="reader" title="Paper PDF viewer" hidden></iframe>
+    <article id="overview" hidden></article>
+  </main>
+</div>
+<noscript>Enable JavaScript to read the papers here.</noscript>
+<script src="library.js"></script>
+</body>
 </html>

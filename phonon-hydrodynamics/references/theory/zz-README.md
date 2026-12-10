@@ -2,7 +2,7 @@
 
 ## [→ OPEN THESE PAPERS](https://hongyuan129.github.io/hydrodynamics-library/#phonon-hydrodynamics)
 
-> **PDF preview blank?** Use the reading page above, or the **PDF FILE** and **ORIGINAL SOURCE** links below.
+> **Read a paper:** select its title in the reading page above. The original source is available above the PDF.
 
 PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.
 

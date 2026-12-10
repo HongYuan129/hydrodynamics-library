@@ -4,7 +4,7 @@ A curated collection on electron, phonon, and coupled electron–phonon hydrodyn
 
 ## [→ OPEN THE READING LIBRARY](https://hongyuan129.github.io/hydrodynamics-library/)
 
-> **PDF preview blank?** Open the reading library above. Each paper has **Read PDF**, **Download PDF**, and **Original source** buttons.
+> **Read a paper:** select its title in the list on the left. The PDF opens beside it, with the original source above it.
 
 ## Quick access
 
