@@ -24,10 +24,14 @@ function paperURL(path) {
 }
 function parsePapers(markdown, base = root) {
   const found = [];
+  const seen = new Set();
   for (const match of markdown.matchAll(/\[([^\n]+?)\]\(([^)\n]+)\)/g)) {
     const url = new URL(match[2], new URL(base, root));
     const path = pdfPath(url.pathname.endsWith('/read.html') ? url.searchParams.get('file') || '' : url.href);
-    if (path) found.push({ path, title: match[1] });
+    if (path && !seen.has(path)) {
+      found.push({ path, title: match[1] });
+      seen.add(path);
+    }
   }
   return found;
 }
@@ -73,21 +77,18 @@ function showPaper(path, push = true) {
   replaceReader(viewer.href);
   if (push) history.pushState(null, '', paperURL(path));
 }
-function inline(parent, text) {
+function inline(parent, text, base = root) {
   const pattern = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
   let end = 0;
   for (const match of text.matchAll(pattern)) {
     parent.append(document.createTextNode(text.slice(end, match.index)));
     const el = document.createElement(match[1] ? 'a' : match[3] ? 'strong' : 'em');
-    if (match[1]) el.textContent = match[1];
-    else inline(el, match[3] || match[4]);
+    inline(el, match[1] || match[3] || match[4], base);
     if (match[1]) {
-      const url = new URL(match[2], root);
+      const url = new URL(match[2], base);
       el.href = url.href;
-      if (url.pathname.endsWith('/read.html')) {
-        const path = pdfPath(url.searchParams.get('file') || '');
-        if (papers.has(path)) el.addEventListener('click', event => { event.preventDefault(); showPaper(path); });
-      }
+      const path = pdfPath(url.pathname.endsWith('/read.html') ? url.searchParams.get('file') || '' : url.href);
+      if (papers.has(path)) el.addEventListener('click', event => { event.preventDefault(); showPaper(path); });
     }
     parent.append(el);
     end = match.index + match[0].length;
@@ -106,6 +107,7 @@ function showReadme(path, push = true) {
   article.replaceChildren();
   article.hidden = false;
   let list = null, table = null;
+  const base = new URL(path, root);
   for (const raw of readmes.get(path).split('\n')) {
     const line = raw.trim().replace(/^>\s*/, '');
     if (!line) { list = null; table = null; continue; }
@@ -113,13 +115,13 @@ function showReadme(path, push = true) {
     if (line.startsWith('|')) {
       if (!table) { table = document.createElement('table'); article.append(table); }
       const row = document.createElement('tr');
-      for (const cell of line.slice(1, -1).split('|')) { const td = document.createElement('td'); inline(td, cell.trim()); row.append(td); }
+      for (const cell of line.slice(1, -1).split('|')) { const td = document.createElement('td'); inline(td, cell.trim(), base); row.append(td); }
       table.append(row);
       continue;
     }
     const heading = line.match(/^(#{1,3})\s+(.*)$/);
     const el = document.createElement(heading ? 'h' + heading[1].length : line.startsWith('- ') ? 'li' : 'p');
-    inline(el, heading ? heading[2] : line.replace(/^- /, ''));
+    inline(el, heading ? heading[2] : line.replace(/^- /, ''), base);
     if (el.tagName === 'LI') {
       if (!list) { list = document.createElement('ul'); article.append(list); }
       list.append(el);
