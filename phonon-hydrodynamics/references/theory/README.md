@@ -1,7 +1,5 @@
 # Phonon hydrodynamics: theory
 
-[Read PDFs in the browser](https://hongyuan129.github.io/hydrodynamics-library/#phonon-hydrodynamics)
-
 PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.
 
 - [Solution of the Linearized Phonon Boltzmann Equation](Solution%20of%20the%20Linearized%20Phonon%20Boltzmann%20Equation.pdf) — Guyer and Krumhansl (1966). Expands the linearized phonon Boltzmann equation in collision-operator eigenmodes and derives macroscopic equations for heat transport and second sound.

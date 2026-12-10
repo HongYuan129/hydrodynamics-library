@@ -2,8 +2,6 @@
 
 A curated collection on electron, phonon, and coupled electron–phonon hydrodynamics, with relaxon and Boltzmann-equation methods.
 
-**[Read the PDFs](https://hongyuan129.github.io/hydrodynamics-library/)** — opens the papers directly in your browser.
-
 ## Quick access
 
 - [First-principles theory of hydrodynamic and tomographic electron transport](relaxon-and-bte/references/theory/First-principles%20theory%20of%20hydrodynamic%20and%20tomographic%20electron%20transport.pdf)
