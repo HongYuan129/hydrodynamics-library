@@ -70,6 +70,7 @@ function showPaper(path, push = true) {
   byId('download').download = path.split('/').pop();
   const viewer = new URL('assets/pdfjs/web/viewer.html', root);
   viewer.searchParams.set('file', pdf.href);
+  viewer.hash = 'page=1&zoom=page-width';
   replaceReader(viewer.href);
   if (push) history.pushState(null, '', paperURL(path));
 }
