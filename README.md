@@ -6,17 +6,17 @@ A curated collection on electron, phonon, and coupled electron–phonon hydrodyn
 
 ## Quick access
 
-- [First-principles theory of hydrodynamic and tomographic electron transport](relaxon-and-bte/references/theory/First-principles%20theory%20of%20hydrodynamic%20and%20tomographic%20electron%20transport.pdf)
-- [Coupled electron-phonon hydrodynamics and viscous thermoelectric equations](relaxon-and-bte/references/theory/Coupled%20electron-phonon%20hydrodynamics%20and%20viscous%20thermoelectric%20equations.pdf)
-- [Transport properties of strongly coupled electron–phonon liquids](relaxon-and-bte/references/theory/Transport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.pdf)
-- [Quantitative measurement of viscosity in two-dimensional electron fluids](electron-hydrodynamics/references/experiments/Quantitative%20measurement%20of%20viscosity%20in%20two-dimensional%20electron%20fluids.pdf)
+- [First-principles theory of hydrodynamic and tomographic electron transport](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FFirst-principles%20theory%20of%20hydrodynamic%20and%20tomographic%20electron%20transport.pdf)
+- [Coupled electron-phonon hydrodynamics and viscous thermoelectric equations](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FCoupled%20electron-phonon%20hydrodynamics%20and%20viscous%20thermoelectric%20equations.pdf)
+- [Transport properties of strongly coupled electron–phonon liquids](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=relaxon-and-bte%2Freferences%2Ftheory%2FTransport%20properties%20of%20strongly%20coupled%20electron%E2%80%93phonon%20liquids.pdf)
+- [Quantitative measurement of viscosity in two-dimensional electron fluids](https://hongyuan129.github.io/hydrodynamics-library/read.html?file=electron-hydrodynamics%2Freferences%2Fexperiments%2FQuantitative%20measurement%20of%20viscosity%20in%20two-dimensional%20electron%20fluids.pdf)
 
 | Category | Theory | Experiments |
 | --- | --- | --- |
-| Electron hydrodynamics | [Papers](electron-hydrodynamics/references/theory/README.md) | [Papers](electron-hydrodynamics/references/experiments/README.md) |
-| Phonon hydrodynamics | [Papers](phonon-hydrodynamics/references/theory/README.md) | [Papers](phonon-hydrodynamics/references/experiments/README.md) |
-| Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/README.md) | — |
-| Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/README.md) | — |
+| Electron hydrodynamics | [Papers](https://hongyuan129.github.io/hydrodynamics-library/#electron-hydrodynamics-theory) | [Papers](https://hongyuan129.github.io/hydrodynamics-library/#electron-hydrodynamics-experiments) |
+| Phonon hydrodynamics | [Papers](https://hongyuan129.github.io/hydrodynamics-library/#phonon-hydrodynamics-theory) | [Papers](https://hongyuan129.github.io/hydrodynamics-library/#phonon-hydrodynamics-experiments) |
+| Coupled electron–phonon hydrodynamics | [Papers](https://hongyuan129.github.io/hydrodynamics-library/#coupled-electron-phonon-hydrodynamics-theory) | — |
+| Relaxon / solving BTE | [Papers](https://hongyuan129.github.io/hydrodynamics-library/#relaxon-and-bte-theory) | — |
 
 **35 papers**, plus **one linked addendum**. [Download BibTeX](bibliography.bib).
 
