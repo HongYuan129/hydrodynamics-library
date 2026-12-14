@@ -1,5 +1,7 @@
 # Phonon hydrodynamics: experiments
 
+[**Add a paper**](../../../CONTRIBUTING.md)
+
 Choose **Open PDF** below. If the preview is blank, return to this list and choose **Original source**. Source links are on this list, not on GitHub’s PDF preview.
 
 PDFs are stored in this folder. Short descriptions are AI-written catalogue summaries.

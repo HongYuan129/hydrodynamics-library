@@ -28,4 +28,4 @@ Each paper is stored as a PDF under its title. Citation metadata is available in
 
 ## Adding references
 
-Select papers within each category’s scope, prioritizing annotated papers, recurring copies, and recently saved references. Store the PDF under its title in each relevant category, then update the category index and bibliography. Attach corrections and supplements to the original paper’s entry.
+[**Add a paper — short guide**](CONTRIBUTING.md). Upload a PDF to the appropriate folder; verified citation details, PDF/source links, and the bibliography are updated automatically.
