@@ -20,7 +20,7 @@ Choose **Open PDF** below. If the preview is blank, return to this list and choo
 | Coupled electron–phonon hydrodynamics | [Papers](coupled-electron-phonon-hydrodynamics/references/theory/zz-README.md) | — |
 | Relaxon / solving BTE | [Papers](relaxon-and-bte/references/theory/zz-README.md) | — |
 
-**36 papers**, plus **1 addendum/correction**. [Download BibTeX](bibliography.bib).
+**40 papers**, plus **1 addendum/correction**. [Download BibTeX](bibliography.bib).
 
 ## Using the library
 

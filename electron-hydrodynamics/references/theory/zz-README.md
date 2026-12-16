@@ -30,4 +30,17 @@ PDFs are stored in this folder. Short descriptions are AI-written catalogue summ
 | --- | --- | --- |
 | [Coordinate shift in the semiclassical Boltzmann equation and the anomalous Hall effect](Coordinate%20shift%20in%20the%20semiclassical%20Boltzmann%20equation%20and%20the%20anomalous%20Hall%20effect.pdf) — Sinitsyn et al. (2006). Derives a gauge-invariant scattering-induced coordinate shift and incorporates side-jump contributions into semiclassical Boltzmann transport. | [**Open PDF**](Coordinate%20shift%20in%20the%20semiclassical%20Boltzmann%20equation%20and%20the%20anomalous%20Hall%20effect.pdf) | [**Original source**](https://doi.org/10.1103/PhysRevB.73.075318) |
 
+## Newly added
+
+| Reference | PDF | Source |
+| --- | --- | --- |
+| [Electron hydrodynamics with a polygonal Fermi surface](Electron%20hydrodynamics%20with%20a%20polygonal%20Fermi%20surface.pdf) — Caleb Q. Cook et al. (2019). | [**Open PDF**](Electron%20hydrodynamics%20with%20a%20polygonal%20Fermi%20surface.pdf) | [**Original source**](https://arxiv.org/pdf/1903.05652v2) |
+| [Conductivity of the classical two-dimensional electron gas](Conductivity%20of%20the%20classical%20two-dimensional%20electron%20gas.pdf) — Hruska et al. (2002). | [**Open PDF**](Conductivity%20of%20the%20classical%20two-dimensional%20electron%20gas.pdf) | [**Original source**](https://doi.org/10.1103/physrevb.65.033315) |
+| [Negative Magnetoresistance in Viscous Flow of Two-Dimensional Electrons](Negative%20Magnetoresistance%20in%20Viscous%20Flow%20of%20Two-Dimensional%20Electrons.pdf) — Alekseev (2016). | [**Open PDF**](Negative%20Magnetoresistance%20in%20Viscous%20Flow%20of%20Two-Dimensional%20Electrons.pdf) | [**Original source**](https://doi.org/10.1103/physrevlett.117.166601) |
+| [Electron viscosity, current vortices and negative nonlocal resistance in graphene](Electron%20viscosity%2C%20current%20vortices%20and%20negative%20nonlocal%20resistance%20in%20graphene.pdf) — Levitov et al. (2016). | [**Open PDF**](Electron%20viscosity%2C%20current%20vortices%20and%20negative%20nonlocal%20resistance%20in%20graphene.pdf) | [**Original source**](https://doi.org/10.1038/nphys3667) |
+
 [All categories](../../../README.md)
+
+
+
+
